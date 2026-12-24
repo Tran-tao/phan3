@@ -1,0 +1,13 @@
+confluent-kafka==2.16.2
+psycopg[binary]==3.3.10
+websockets==17.4
+feedparser==6.0.14
+requests>=2.32,<3
+vaderSentiment==3.3.2
+streamlit==1.69.0
+plotly==7.2.0
+pandas==3.1.2
+scikit-learn>=1.7,<2
+matplotlib>=3.10,<4
+onnxruntime==1.32.0
+tokenizers==0.23.3
